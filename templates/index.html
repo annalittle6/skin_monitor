@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Skin Health Monitor</title>
+</head>
+<body>
+    <h2>Skin Health Monitor</h2>
+
+    <!-- Weater API Dashboard widget -->
+
+    <div>
+        <strong>Today's local UV index:</strong> {{ uv }} <br>
+        <strong>Advice:</strong> {{ advice }}
+    </div>
+    <br><br>
+
+    <form action="/log-spot" method ="POST" enctype="multipart/form-data">
+        <label for="spot_id">Spot Name:</label>
+        <input type="text" id="spot_id" name="spot_id" placeholder="e.g., Left Arm, Lower Back" required>
+        <br><br>
+
+        <label for="photo">Upload Image:</label>
+        <input type ="file" id="photo" name= "photo" accept="image/*" required>
+        <br><br>
+
+        <div class="checkbox_group">
+            <label><strong> Select All Symptoms That Apply:</strong></label><br>
+            <input type="checkbox" name="asymmetry"> Asymmetry (Halves do not match)<br>
+            <input type="checkbox" name="border"> Border (Irregular or blurred edges)<br>
+            <input type="checkbox" name="color"> Color (Varying shades or multi-colored)<br>
+            <input type="checkbox" name="diameter"> Diameter (Larger than 6mm)<br>
+            <input type="checkbox" name="evolution"> Evolution (Noticably changing over time)<br><br>
+        </div>
+
+        <button type="submit">Log Entry & Assess Risk</button>
+    </form>
+</body>
+</html>
+      
+
+    
+

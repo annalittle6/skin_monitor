@@ -1,0 +1,12 @@
+date,spot_id,photo_filename,asymmetry,border,color,diameter,evolution,confidence_score,risk_level,uv_index
+2026-06-04 14:56,toenail,toenail_20260604145600_IMG_5151.jpg,True,True,True,False,False,45,MEDIUM RISK,6.15
+2026-06-04 14:58,right pinky toenail,right_pinky_toenail_20260604145815_IMG_5151.jpg,False,False,False,True,False,25,LOW RISK,6.15
+2026-06-04 15:03,right pinky toenail,right_pinky_toenail_20260604150325_IMG_5184.jpg,False,False,False,True,False,25,LOW RISK,6.15
+2026-06-04 15:04,lower back,lower_back_20260604150441_IMG_5175.jpg,True,True,True,False,False,45,MEDIUM RISK,6.15
+2026-06-04 15:05,lower back,lower_back_20260604150536_IMG_5184.jpg,True,True,True,True,True,100,HIGH RISK,6.15
+2026-06-04 15:11,right elbow,right_elbow_20260604151146_IMG_5184.jpg,False,False,False,True,False,25,LOW RISK,6.15
+2026-06-04 15:20,upper back,upper_back_20260604152042_IMG_5174.jpg,True,True,False,True,False,55,MEDIUM RISK,6.15
+2026-06-04 15:21,upper back,upper_back_20260604152155_IMG_5151.jpg,True,True,True,True,True,100,HIGH RISK,6.15
+2026-06-04 15:39,lower stomach,lower_stomach_20260604153907_IMG_5173.HEIC,True,True,True,False,False,45,MEDIUM RISK,6.15
+2026-06-04 15:41,upper back right,upper_back_right_20260604154117_IMG_5185.jpg,False,True,True,False,False,30,LOW RISK,6.15
+2026-06-04 15:41,upper back right,upper_back_right_20260604154137_IMG_5184.jpg,False,True,True,True,True,85,HIGH RISK,6.15
