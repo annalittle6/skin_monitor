@@ -1,0 +1,1 @@
+I used AI to get a better idea of how to scope my project and plan out how I was going to spread out my work. I also used it to ask questions about styling and colors. I also used it to figure out why my photos weren't showing up when I ran my program, which ended up just being a result of cache in my chrome browser.
